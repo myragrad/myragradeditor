@@ -1,6 +1,6 @@
 // Versi web tetap bisa dibuka tanpa internet setelah pertama kali dimuat
-const NAME = 'myra-3d6b8366';
-const FILES = ["./","assets/raw-a68b1e0b.bin","assets/matte-1b12003b.bin","assets/ai-f1a8da11.bin","assets/aiGpu-e4b2fe6e.bin","assets/ort-2e0732a6.bin","assets/model-4f85a495.bin"];
+const NAME = 'myra-bbf56cea';
+const FILES = ["./","assets/raw-a68b1e0b.bin","assets/matte-1b12003b.bin","assets/ai-bbf6b179.bin","assets/aiGpu-f13fc7b3.bin","assets/ort-2e0732a6.bin","assets/model-4f85a495.bin"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
