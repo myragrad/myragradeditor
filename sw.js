@@ -1,5 +1,5 @@
 // Versi web tetap bisa dibuka tanpa internet setelah pertama kali dimuat
-const NAME = 'myra-3c7d7cdc';
+const NAME = 'myra-068dacb5';
 const FILES = ["./","assets/raw-a68b1e0b.bin","assets/matte-1b12003b.bin","assets/ai-c5a51c96.bin","assets/aiGpu-6f731551.bin","assets/ort-2e0732a6.bin","assets/model-4f85a495.bin"];
 
 self.addEventListener('install', (e) => {
