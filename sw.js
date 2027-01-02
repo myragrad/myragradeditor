@@ -1,9 +1,9 @@
 // Versi web tetap bisa dibuka tanpa internet setelah pertama kali dimuat
-const NAME = 'myra-b512d36a';
-const FILES = ["./","assets/raw-e2e42f85.bin","assets/matte-1b12003b.bin","assets/ai-6994a1b0.bin","assets/aiGpu-f6d67ab3.bin","assets/ort-2e0732a6.bin","assets/model-4f85a495.bin"];
-// file besar (model AI, PhotoCraft) disimpan terpisah, jadi versi baru hanya mengambil yang memang berubah
+const NAME = 'myra-cdaf882e';
+const FILES = ["./","assets/raw-e2e42f85.bin","assets/matte-4a746665.bin","assets/ai-6994a1b0.bin","assets/aiGpu-f6d67ab3.bin","assets/ort-2e0732a6.bin","assets/model-6e01083e.bin"];
+// file besar (model AI) disimpan terpisah, jadi versi baru hanya mengambil yang memang berubah
 const BIG = 'myra-aset';
-const ALL = ["assets/raw-e2e42f85.bin","assets/matte-1b12003b.bin","assets/ai-6994a1b0.bin","assets/aiGpu-f6d67ab3.bin","assets/ort-2e0732a6.bin","assets/model-4f85a495.bin","assets/ortGpu-1-0cf5f306.bin","assets/lama-1-18134f8d.bin","assets/lama-2-55fb0284.bin","assets/lama-3-adf48c5f.bin","assets/lama-4-a78f7a11.bin","assets/lama-5-5ff22db8.bin","assets/lama-6-569d5c1d.bin","assets/lama-7-00dfbb22.bin","assets/samEncoder-1-7e83b357.bin","assets/samDecoder-1-851ee858.bin","assets/shape-1-d8857995.bin","assets/shape-2-b12b0ea7.bin","assets/shape-3-bbbb7255.bin","assets/shape-4-2f8f1e98.bin","assets/shape-5-ae52cec5.bin","assets/shape-6-63e46e8b.bin","assets/shape-7-a86b58e1.bin","assets/shape-8-70c269bc.bin","assets/people-1-6e28b678.bin","assets/people-2-fd17aaaa.bin","assets/face-1-888ea71f.bin","assets/photocraft-1-db0aee70.bin","assets/photocraft-2-e1c778fa.bin","assets/photocraft-3-2abd446c.bin","assets/photocraft-4-55ed80b8.bin","assets/photocraftJs-1-e35e5881.bin"];
+const ALL = ["assets/raw-e2e42f85.bin","assets/matte-4a746665.bin","assets/ai-6994a1b0.bin","assets/aiGpu-f6d67ab3.bin","assets/ort-2e0732a6.bin","assets/model-6e01083e.bin","assets/ortGpu-1-0cf5f306.bin","assets/lama-1-18134f8d.bin","assets/lama-2-55fb0284.bin","assets/lama-3-adf48c5f.bin","assets/lama-4-a78f7a11.bin","assets/lama-5-5ff22db8.bin","assets/lama-6-569d5c1d.bin","assets/lama-7-00dfbb22.bin","assets/samEncoder-1-7e83b357.bin","assets/samDecoder-1-851ee858.bin","assets/shape-1-d8857995.bin","assets/shape-2-b12b0ea7.bin","assets/shape-3-bbbb7255.bin","assets/shape-4-2f8f1e98.bin","assets/shape-5-ae52cec5.bin","assets/shape-6-63e46e8b.bin","assets/shape-7-a86b58e1.bin","assets/shape-8-70c269bc.bin","assets/people-1-6e28b678.bin","assets/people-2-fd17aaaa.bin","assets/face-1-888ea71f.bin"];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
